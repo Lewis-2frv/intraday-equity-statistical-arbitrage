@@ -1,0 +1,21 @@
+$ python -m pip install -e . --no-build-isolation --no-deps
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Obtaining file:///mnt/data/CrossImpact_Final_Release/CrossImpact
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: crossimpact
+  Building editable for crossimpact (pyproject.toml): started
+  Building editable for crossimpact (pyproject.toml): finished with status 'done'
+  Created wheel for crossimpact: filename=crossimpact-5.2.0-0.editable-py3-none-any.whl size=8421 sha256=175831cd2cb508548a59bddc3a40e3d3d71a86b1b4c9cf9fb33b023861e01e8c
+  Stored in directory: /tmp/pip-ephem-wheel-cache-vv69i1lq/wheels/1f/80/5a/af156ac3cd3c4d29dfe7ff308d2aa7bbb2e85ed2882e8c8050
+Successfully built crossimpact
+Installing collected packages: crossimpact
+  Attempting uninstall: crossimpact
+    Found existing installation: crossimpact 5.2.0
+    Uninstalling crossimpact-5.2.0:
+      Successfully uninstalled crossimpact-5.2.0
+Successfully installed crossimpact-5.2.0
+offline editable package install: PASS
+NOTE: dependency download/resolution was not re-tested because network access is disabled in this execution environment; GitHub CI performs the normal install path.

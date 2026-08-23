@@ -1,0 +1,21 @@
+{
+  "base_alpha": "1.0x target gross; no explicit leverage multiplier; all public performance outputs are unlevered",
+  "bootstrap_seed": 42,
+  "code_tree_sha256": "58af46f86b74989f5d0590bef7f9be3c42f22fb5055e9a2435cff43a12a7a24c",
+  "common_regular_hours_bars": 48750,
+  "config_sha256": "d3c01af03c05dc65a465c6b61258e161cbee7ea57805a5a5970f638d669f34c4",
+  "data_end": "2026-07-31 19:59:00+00:00",
+  "data_interval": "1 minute",
+  "data_start": "2026-02-02 14:30:00+00:00",
+  "data_warning": "Public OHLCV evaluation sample; no historical NBBO. Effective cost is a stress assumption, not a measured spread/impact series.",
+  "execution": "signal on completed minute; trade after 1 minute(s); intraday liquidation; no overnight positions",
+  "experiment_id": "838126f9fbf2",
+  "headline_cost_bps_one_way": 1.0,
+  "numpy_version": "2.3.5",
+  "opening_weighting": "rank",
+  "pandas_version": "2.2.3",
+  "post_warmup_days": 106,
+  "python_version": "3.13.5",
+  "selection_status": "development research candidate; all Feb-Jul windows have now been inspected and must not be described as analyst-blind OOS",
+  "strategy": "CrossImpact v5.2"
+}

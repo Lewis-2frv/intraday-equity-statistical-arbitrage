@@ -1,0 +1,11 @@
+{
+  "annualized_return_pct_2_5": 7.895042223313942,
+  "annualized_return_pct_97_5": 43.20648694607526,
+  "annualized_return_pct_median": 23.16108408577933,
+  "method": "circular 5-session block bootstrap",
+  "n_resamples": 5000,
+  "sharpe_2_5": 1.7637417380502014,
+  "sharpe_97_5": 7.710078632212585,
+  "sharpe_median": 4.5710336993943,
+  "warning": "Sampling uncertainty only; it does not correct for researcher degrees of freedom, strategy selection, vendor effects, or nonlinear impact."
+}

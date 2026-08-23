@@ -1,0 +1,2 @@
+$ raw-data release check
+data/raw contains no redistributed raw market files: PASS

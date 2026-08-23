@@ -1,0 +1,5 @@
+$ python scripts/validate_results.py
+CrossImpact v5.2 result integrity checks passed
+experiment_id=838126f9fbf2
+1x ending_equity=$1,092,672.35
+1x annualized=23.45%

@@ -1,0 +1,34 @@
+stocks: [AAPL, MSFT, NVDA, AMD, META, TSLA, AMZN, GOOG, AVGO]
+benchmark: NAS100
+diagnostic_benchmark: SPX500
+timezone: America/New_York
+bar_minutes: 1
+file_suffix: 1m
+opening_signal_position: 29
+early_core_switch_position: 59
+core_signal_positions: [89, 149]
+final_hold_minutes: 60
+execution_delay_minutes: 1
+beta_window_bars: 1170
+beta_min_bars: 390
+residual_fast_bars: 15
+residual_confirm_bars: 30
+shock_lookback_bars: 7800
+shock_min_bars: 1950
+shock_quantiles: [0.50, 0.60, 0.70]
+agreement_count: 7
+core_top_bottom_k: 3
+shock_floor_quantile: 0.60
+early_switch_quantile: 0.70
+selected_names_must_persist: true
+opening_top_bottom_k: 4
+opening_weighting: rank
+target_gross: 1.0
+max_signal_gross: 1.0
+cost_bps_one_way: 1.0
+initial_capital: 1000000.0
+development_start: '2026-02-02'
+validation_start: '2026-04-22'
+evaluation_start: '2026-06-11'
+post_warmup_start: '2026-03-02'
+sample_end_exclusive: '2026-08-01'

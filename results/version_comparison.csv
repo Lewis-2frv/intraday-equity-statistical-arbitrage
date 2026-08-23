@@ -1,0 +1,5 @@
+version,annualized_return_pct,sharpe,max_drawdown_pct,note
+v3 1x,6.99,2.88,-0.6,minute core only / older schedule
+v4 1x,7.41,3.19,-0.55,morning-only core
+v5.1 1x,20.65,4.75,-0.96,equal-weight opening sleeve + core
+v5.2 1x,23.453786645820273,4.58778688198783,-1.00923128258128,linearly rank-weighted opening sleeve + frozen core
