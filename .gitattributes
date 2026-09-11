@@ -6,3 +6,6 @@
 *.gif binary
 *.pdf binary
 *.zip binary
+
+# Keep the generated standalone report without classifying the project as HTML.
+results/report.html linguist-generated=true
