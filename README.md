@@ -1,5 +1,14 @@
 # CrossImpact v5.2
 
+[![CI](https://github.com/Lewis-2frv/intraday-equity-statistical-arbitrage/actions/workflows/tests.yml/badge.svg)](https://github.com/Lewis-2frv/intraday-equity-statistical-arbitrage/actions/workflows/tests.yml)
+[![Python 3.11 | 3.12](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[Results](docs/RESULTS.md) ·
+[Research Memo](docs/QUANT_RESEARCH_MEMO.md) ·
+[Model Selection](docs/MODEL_SELECTION_LOG.md) ·
+[Validation](docs/TESTING_AND_VALIDATION.md)
+
 **Intraday equity price-discovery & market-neutral statistical-arbitrage research engine**
 
 CrossImpact studies whether information is absorbed unevenly across a tightly related basket of liquid US growth/technology equities. The project converts that hypothesis into a point-in-time research system: residual features → cross-sectional portfolio construction → next-minute simulated execution → transaction costs → share-level P&L → robustness and model-selection diagnostics.
